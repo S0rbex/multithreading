@@ -2,7 +2,7 @@ package vitalitus.hw;
 
 import java.util.concurrent.ConcurrentHashMap;
 
-class Warehouse {
+public class Warehouse {
     private final ConcurrentHashMap<String, Integer> inventory = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<String, Double> prices = new ConcurrentHashMap<>();
 
